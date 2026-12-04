@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "casg-grading"
+version = "1.0.0"
+description = "Coverage-Aware Structured Grading (CASG): distribution-aware calibration for LLM scoring"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Chong Zhou", email = "zhonghuazc@126.com" }]
+keywords = ["llm", "grading", "automated-assessment", "rubric", "education"]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+]
+
+[project.optional-dependencies]
+llm = ["openai>=1.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+casg = "casg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["casg*"]
+
+[tool.setuptools.package-data]
+casg = ["loss_configs/*.json"]

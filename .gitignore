@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+*.bak_*
+
+# Student records and derived result files are not distributed with this
+# repository. See the Data availability statement of the manuscript.
+data/
+results/
+*.xlsx
+
+# Figure artefacts are produced locally and are not deposited.
+figures/*.png
